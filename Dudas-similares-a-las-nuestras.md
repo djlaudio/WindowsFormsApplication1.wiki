@@ -1,0 +1,1 @@
+http://crypto.stackexchange.com/questions/22800/trivium-example
